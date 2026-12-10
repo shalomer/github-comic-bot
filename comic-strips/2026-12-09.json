@@ -1,0 +1,78 @@
+{
+  "date": "2026-12-09",
+  "commits": [
+    {
+      "sha": "a360644",
+      "message": "docs(marketing): log the Speed Date email to 15 coaches",
+      "author": "shalombook"
+    },
+    {
+      "sha": "01222f5",
+      "message": "docs: log the Speed Date 3 women ad (#263)",
+      "author": "shalomer"
+    },
+    {
+      "sha": "af8338b",
+      "message": "docs(research): Speed Date AI customer survey, 6 AI men (#262)",
+      "author": "shalomer"
+    }
+  ],
+  "panels": [
+    {
+      "title": "docs(marketing): log the Speed Date email to 15 coaches",
+      "scene": "Knight holding a feather quill and writing on a parchment. Fifteen muscular medieval coaches with whistles are crying tears of joy while holding tiny scrolls. Villagers drop to their knees in worship.",
+      "bubbles": [
+        {
+          "speaker": "Villager",
+          "text": "The sacred message has reached the fifteen coaches! Salvation!"
+        },
+        {
+          "speaker": "Knight",
+          "text": "I just logged that fifteen people got an email."
+        }
+      ]
+    },
+    {
+      "title": "docs: log the Speed Date 3 women ad (#263)",
+      "scene": "A massive wooden billboard in the town square displaying paintings of three medieval ladies. Villagers are placing fruit and flowers at the base of the billboard like an altar. Knight is standing nearby making a tiny checkmark in a book.",
+      "bubbles": [
+        {
+          "speaker": "Villager 1",
+          "text": "A holy shrine of maiden matching! The gods smile upon us!"
+        },
+        {
+          "speaker": "Knight",
+          "text": "It's pull request 263. I logged an ad."
+        }
+      ]
+    },
+    {
+      "title": "docs(research): Speed Date AI customer survey, 6 AI men (#262)",
+      "scene": "Six shiny metal magic golems wearing fine suits stand in a straight line. Villagers are swooning and fainting onto the grass. Knight taps one golem's metal chest with a clipboard.",
+      "bubbles": [
+        {
+          "speaker": "Villager 1",
+          "text": "Six perfect magic gentlemen! Take my heart, metal prince!"
+        },
+        {
+          "speaker": "Knight",
+          "text": "They are fake survey profiles."
+        }
+      ]
+    },
+    {
+      "title": "3 commits. 0 lines of code. 3 documentation logs.",
+      "scene": "Knight sits on a wooden crate eating a loaf of bread, looking utterly bored. In the background, villagers are carving a giant stone statue of a parchment scroll. A woman holds up her newborn child.",
+      "bubbles": [
+        {
+          "speaker": "Villager",
+          "text": "We shall name our baby Speed-Date-AI-Survey-PR-262!"
+        },
+        {
+          "speaker": "Knight",
+          "text": "I literally just wrote notes today."
+        }
+      ]
+    }
+  ]
+}
