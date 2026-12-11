@@ -1,0 +1,102 @@
+{
+  "date": "2026-12-10",
+  "commits": [
+    {
+      "sha": "2086230",
+      "message": "docs(parking-lot): booked speed dates idea (#270)",
+      "author": "shalomer"
+    },
+    {
+      "sha": "5631a0b",
+      "message": "docs(product-log): speed date camera off at end, no dance hint (#269)",
+      "author": "shalomer"
+    },
+    {
+      "sha": "ea407e0",
+      "message": "docs(product-log): speed date calmer faces and mood rules (#268)",
+      "author": "shalomer"
+    },
+    {
+      "sha": "f153d5a",
+      "message": "docs(product-log): speed date pause fix, measured on real calls (#267)",
+      "author": "shalomer"
+    },
+    {
+      "sha": "628b07d",
+      "message": "docs(product-log): speed date leave button, correction on pause and quiet fixes (#266)",
+      "author": "shalomer"
+    },
+    {
+      "sha": "be671f5",
+      "message": "docs(product-log): speed date silent date fix (#265)",
+      "author": "shalomer"
+    },
+    {
+      "sha": "fcafa6d",
+      "message": "docs(product-log): speed date difficulty levels and natural pauses (#264)",
+      "author": "shalomer"
+    }
+  ],
+  "panels": [
+    {
+      "title": "Fix: speed date silent date bug",
+      "scene": "Two villagers sit at a wooden speed-dating table in total mute horror, frozen by a floating dark ghost labeled 'isMuted=true'. Knight pokes the ghost with his sword, turning it into sparkles.",
+      "bubbles": [
+        {
+          "speaker": "Villager",
+          "text": "THE MONSTER OF SILENCE IS DEFEATED! I CAN TALK ABOUT MY GOATS AGAIN!"
+        },
+        {
+          "speaker": "Knight",
+          "text": "The microphone was turned off."
+        }
+      ]
+    },
+    {
+      "title": "Speed date: turn off camera at end, no dance hint",
+      "scene": "A villager is doing an awful, embarrassed dance in front of a glowing magic mirror. Knight casually throws a heavy black curtain over the mirror.",
+      "bubbles": [
+        {
+          "speaker": "Villager",
+          "text": "HE SAVED ME FROM DOING AWKWARD DANCES WHEN THE TIME RUNS OUT!"
+        },
+        {
+          "speaker": "Other villager",
+          "text": "A MIRACLE! NO MORE SHAMEFUL FLAPPING!"
+        },
+        {
+          "speaker": "Knight",
+          "text": "The call ended. Stop moving."
+        }
+      ]
+    },
+    {
+      "title": "Add speed date leave button",
+      "scene": "A villager on a terrible date pulls a giant wooden lever labeled LEAVE BUTTON. A trapdoor opens underneath her annoying date partner, dropping him into a haystack.",
+      "bubbles": [
+        {
+          "speaker": "Villager",
+          "text": "AN ESCAPE TRAPDOOR FROM BORING CONVERSATIONS! HE IS A GOD!"
+        },
+        {
+          "speaker": "Knight",
+          "text": "It's a leave button."
+        }
+      ]
+    },
+    {
+      "title": "7 commits logged. 4 speed date fixes. 1 trapdoor built.",
+      "scene": "Knight sits exhausted on a wooden stool sipping tea. In the background, villagers are weeping tears of joy and building a giant golden statue of a leave button.",
+      "bubbles": [
+        {
+          "speaker": "Villager",
+          "text": "We shall name our firstborn child Speed-Date-Fix!"
+        },
+        {
+          "speaker": "Knight",
+          "text": "Please just go on normal dates."
+        }
+      ]
+    }
+  ]
+}
